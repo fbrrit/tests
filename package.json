@@ -1,0 +1,37 @@
+{
+  "name": "test_wb",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "setup": "node setup-schema.js",
+    "prisma": "ts-node src/demos/1-prisma-demo.ts",
+    "drizzle": "ts-node src/demos/2-drizzle-demo.ts",
+    "typeorm": "ts-node src/demos/3-typeorm-demo.ts",
+    "postgraphile": "ts-node src/demos/4-postgraphile-demo.ts",
+    "kysely": "ts-node src/demos/5-kysely-demo.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "PostgreSQL ORM/Query Technology Comparison Demo",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.2.0",
+    "cors": "^2.8.6",
+    "drizzle-kit": "^0.31.8",
+    "drizzle-orm": "^0.45.1",
+    "express": "^5.2.1",
+    "kysely": "^0.28.11",
+    "pg": "^8.18.0",
+    "postgraphile": "^4.14.1",
+    "postgres": "^3.4.8",
+    "prisma": "^5.22.0",
+    "reflect-metadata": "^0.2.2",
+    "ts-node": "^10.9.2",
+    "typeorm": "^0.3.28",
+    "typescript": "^5.9.3"
+  }
+}
